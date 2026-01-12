@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duwakot Girls Hostel</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+    --dark-blue: #0d1b3e;
+    --orange: #f28c28;
+    --green: #4f7942;
+    --text-dark: #333;
+    --white: #ffffff;
+    /* This is the light sky blue background from your video */
+    --bg-blue: #e3f2fd; 
+}
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { 
+    background-color: var(--bg-blue); /* Sets the whole page to light blue */
+    color: var(--text-dark); 
+    line-height: 1.6; 
+            }
+        
+        /* Navigation */
+        header { background: #f28c28; padding: 20px 0; text-align: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .logo { max-width: 90px; margin-bottom: 1px; }
+        nav ul { list-style: none; display: flex; justify-content: center; gap: 25px; flex-wrap: wrap; }
+        nav a { text-decoration: none; color: var(--text-dark); font-weight: 500; font-size: 0.95rem; }
+        nav a:hover { color: var(--white); border-bottom: 2px solid var(--white); }
+
+        .container-white {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+        /* General Sections */
+        section { padding: 80px 10% 40px; }
+        h2 { font-size: 2.5rem; margin-bottom: 20px; text-align: center; }
+        .container { max-width: 1200px; margin: auto; }
+
+        /* Home Section */
+        #home { text-align: center; }
+        .hero-img { width: 100%; height: 1000px; object-fit: cover; border-radius: 8px; margin: 20px 0; background: #ddd; }
+        .hero-text { font-size: 1.2rem; color: #666; max-width: 800px; margin: auto; }
+        .p-text { font-size: 1.2rem; text-align: left; margin-top: 20px; line-height: 1.5; color: #555; }
+        .pr-text { font-size: 1.5rem; text-align: center; margin-top: 20px; line-height: 1.2; color: #555; }
+
+        /* Gallery Section */
+        .gallery-item { display: flex; align-items: center; gap: 40px; margin-bottom: 10px; }
+        .gallery-item:nth-child(even) { flex-direction: row-reverse; }
+        .gallery-img { width: 400px; height: 600px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        .gallery-content { width: 50%; }
+        .gallery-content h3 { font-size: 2rem; margin-bottom: 15px; }
+        .feature-list { list-style: none; font-size: 1.5rem; margin-top: 25px; font-weight: bold; color: var(--green); text-align: center; }
+
+        /* Facilities Grid */
+        .facilities-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-top: 40px; }
+        .facility-card { text-align: center; padding: 30px; background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+        .facility-card i { font-size: 3rem; color: var(--dark-blue); margin-bottom: 15px; }
+
+        /* Form */
+        form { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 800px; margin: auto; }
+        form input, form textarea { padding: 12px; border: 1px solid #ddd; border-radius: 5px; width: 100%; }
+        form textarea { grid-column: span 2; height: 120px; }
+        .btn-send { grid-column: span 2; background: var(--orange); color: white; border: none; padding: 15px; cursor: pointer; font-size: 1.1rem; border-radius: 5px; }
+
+        /* Contact */
+        #contact { background: var(--light-bg); text-align: center; }
+        .map-placeholder { width: 100%; height: 350px; background: #eee; display: flex; align-items: center; justify-content: center; margin-bottom: 40px; }
+        .contact-info { margin-bottom: 30px; }
+        .btn-book { background: var(--orange); color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; }
+
+        /* Footer */
+        footer { background: var(--dark-blue); color: white; padding: 40px 10%; text-align: center; }
+        .social-icons { margin-top: 20px; }
+        .social-icons i { font-size: 1.5rem; margin: 0 10px; cursor: pointer; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .gallery-item, .gallery-item:nth-child(even) { flex-direction: column; }
+            .gallery-img, .gallery-content { width: 100%; }
+            form { grid-template-columns: 1fr; }
+            form textarea, .btn-send { grid-column: span 1; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="./Images/logo.png" alt="Duwakot Logo" class="logo"> <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#gallery">Accommodation & Gallery</a></li>
+            <li><a href="#facilities">Facilities & Security</a></li>
+            <li><a href="#admission">Admission & Inquiry</a></li>
+            <li><a href="#contact">Contact & Location</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section id="home">
+        <h2>"Your Safe & Comfortable Home Away From Home"</h2>
+        <p class="hero-text">Premier living for students and working professionals in the heart of Duwakot. Experience a nurturing environment designed for your success.</p>
+        <img src="./Images/building.jpeg" alt="Hostel View" class="hero-img"> <div class="container" style="text-align: left; margin-top: 40px;">
+            <h2>"About the Hostel"</h2>
+            <p class="p-text">At Duwakot Girls Hostel, we understand that moving away from home is a big step. That's why we've created more than just a place to stay—we've built a community. Our hostel is designed to provide the perfect balance between a quiet study environment and a vibrant social life.</p>
+            <p class="p-text">From our well-furnished rooms to our clean and modern common areas, every detail is managed with care to ensure our residents feel secure, happy, and inspired every single day.</p>
+        </div>
+    </section>
+
+    <section id="gallery" style="background: var(--light-bg);">
+        <div class="container">
+            <div class="gallery-item">
+                <img src="./Images/hall.jpeg" alt="Hall and Dining" class="gallery-img"> <div class="gallery-content">
+                    <h2>"Hall & Dining"</h2>
+                    <p class="pr-text">"A bright and airy common area designed for comfort, featuring cozy lounging and a spacious dining zone for shared meals."</p>
+                    <ul class="feature-list">
+                        <li>"Comfortable Seating"</li>
+                        <li>"Open Concept"</li>
+                        <li>"Warm Ambiance"</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="./Images/bedroom.jpeg" alt="Cozy Bedroom" class="gallery-img"> <div class="gallery-content">
+                    <h2>"Cozy Bedroom"</h2>
+                    <p class="pr-text">"Experience true comfort in our colorful, carpeted rooms, thoughtfully laid out with ample storage and natural light to make you feel right at home."</p>
+                    <ul class="feature-list">
+                        <li>"Natural Light"</li>
+                        <li>"Personal Space"</li>
+                        <li>"Storage"</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="facilities">
+        <h2>"Facilities & Security"</h2>
+        <p style="text-align: center; font-weight: bold; color: var(--orange);">YOUR SAFETY, OUR PRIORITY</p>
+        <div class="facilities-grid">
+            <div class="facility-card">
+                <i class="fas fa-wifi"></i>
+                <h4>High-Speed Wi-Fi</h4>
+                <p>Seamless internet access throughout the hostel to support your research and online classes.</p>
+            </div>
+            <div class="facility-card">
+                <i class="fas fa-video"></i>
+                <h4>24/7 CCTV Surveillance</h4>
+                <p>Continuous monitoring of all entry points and common areas for round-the-clock peace of mind.</p>
+            </div>
+            <div class="facility-card">
+                <i class="fas fa-utensils"></i>
+                <h4>Hygienic Mess</h4>
+                <p>Home-style, nutritious meals prepared daily in our clean kitchen facility.</p>
+            </div>
+            <div class="facility-card">
+                <i class="fas fa-tint"></i>
+                <h4>Purified Water</h4>
+                <p>24/7 access to clean, filtered drinking water.</p>
+            </div>
+            <div class="facility-card">
+                <i class="fas fa-bolt"></i>
+                <h4>Power Backup</h4>
+                <p>Reliable 24/7 electricity to ensure your schedule is never interrupted.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="admission" style="background: var(--light-bg);">
+        <h2>"Admission & Inquiry"</h2>
+        <p style="text-align: center; margin-bottom: 30px;">Your journey to a safe, comfortable, and successful academic year starts here.</p>
+
+        <form action="https://formspree.io/f/xvzzoond" method="POST">
+            <input type="hidden" name="_next" value="https://duwakotgirlshostel.netlify.app/success.html">
+    <input type="text" name="First Name" placeholder="First name*" required>
+    <input type="text" name="Last Name" placeholder="Last name*" required>
+    <input type="email" name="Email" placeholder="Email address*" required>
+    <input type="tel" name="Phone" placeholder="Phone number*" required>
+    <textarea name="Message" placeholder="Message*"></textarea>
+    <input type="text" name="Custom Field" placeholder="Room Preference (Single/Shared)">
+    <button type="submit" class="btn-send">Send Inquiry</button>
+</form>
+    </section>
+
+    <section id="contact">
+        <h2>"Find Us on the Map"</h2>
+        <div class="map-placeholder">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d26863.314252945107!2d85.38992617271306!3d27.69536222608972!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb1aef403db575%3A0x53157d88cbb3929a!2sDuwakot%2C%20Nepal!5e1!3m2!1sen!2sin!4v1768179846134!5m2!1sen!2sin" width=100% height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="contact-info">
+            <h2 style="margin-bottom: 0px;">"Reach Out to Us"</h2>
+            <p style="color: #f28c28; font-size: 1.2rem; margin-bottom: 10px;">Have a specific question? Our management team is ready to help.</p>
+            <div style="font-size: 1.15rem; margin-top: 40px;" >
+            <p><strong>Barudkhana, Duwakot Bhaktapur</strong></p>
+            <p>(Opposite to Kathmandu Medical College and Hospital)</p>
+            <p><strong>Phone:</strong> +977 984-0853182</p>
+            <p><strong>WhatsApp:</strong> +977 9827233433</p>
+            <p><strong>Email: </strong> duwakotgirlshostel@gmail.com</p>
+            </div>
+        </div>
+        <!-- <a href="#" class="btn-book">Book Now</a> -->
+    </section>
+</main>
+
+<footer>
+    <p>All Rights Reserved @ DuwakotGirlsHostel 2026</p>
+    <div class="social-icons">
+        <i class="fab fa-facebook" style="color: rgb(62, 62, 209);"></i>
+        <i class="fab fa-instagram" style="color: rgb(248, 9, 101);"></i>
+        <!-- <i class="fab fa-whatsapp"></i> -->
+        <style>
+.whatsapp-button {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+width: 12px;
+height: 12px;
+/* background-color: #25D366; */
+border-radius: 50%;
+color: white;
+font-size: 24px;
+text-decoration: none;
+border: none;
+cursor: pointer;
+box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+.whatsapp-button img {
+    transform: translateY(6px) translateX(18px);
+width: 28px;
+height: 28px;
+}
+.whatsapp-button:hover {
+/* background-color: #1EBE5B; */
+transform: translateY(-2px);
+box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+.whatsapp-button:active {
+background-color: #169F46;
+transform: translateY(0);
+box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+</style>
+<a href="https://wa.me/+9779827233433?text=Hello!%20Welcome%20To%20Our%20Hostel" target="_blank" class="whatsapp-button">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+</a>
+    </div>
+</footer>
+
+<script>
+    // Simple smooth scroll
+    document.querySelectorAll('nav a').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+</script>
+
+</body>
+</html>
